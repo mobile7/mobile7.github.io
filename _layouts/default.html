@@ -233,7 +233,7 @@
         <div class="nav-right">
             <div class="tabs">
                 {% for category in site.categories %}
-                <a href="{{ site.url }}/category/{{ category | first | slugify }}/">{{ category | first }}</a>
+                <a href="{{ '/category/' | append: category[0] | append: '/' | relative_url }}">{{ category | first }}</a>
                 {% endfor %}
             </div>
         </div>
