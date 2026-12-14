@@ -1,0 +1,13 @@
+main:
+  - title: "ألعاب"
+    url: /category/العاب/
+  - title: "تطبيقات"
+    url: /category/تطبيقات/
+  - title: "شروحات"
+    url: /category/شروحات/
+  - title: "تقنية"
+    url: /category/تقنية/
+  - title: "منوعات"
+    url: /virals/
+  - title: "من نحن"
+    url: /about/

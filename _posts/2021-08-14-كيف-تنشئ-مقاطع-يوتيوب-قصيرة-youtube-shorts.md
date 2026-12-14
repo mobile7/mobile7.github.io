@@ -1,12 +1,13 @@
 ---
-layout: post
 title: "كيف تنشئ مقاطع يوتيوب القصيرة YouTube Shorts: الدليل الكامل من التصوير إلى الربح"
 description: "شرح شامل لمقاطع YouTube Shorts: طريقة التصوير والرفع من الهاتف، المدة المسموحة، إضافة الموسيقى دون مشاكل حقوق، شروط الربح من الشورتس، ونصائح عملية لزيادة المشاهدات."
 date: 2021-08-14 17:08 +0200
 last_modified_at: 2026-12-14
 categories: 
     - "شروحات"
-image: /assets/posts/كيف-تنشئ-مقاطع-يوتيوب-قصيرة-youtube-shorts/thumbnail.webp
+header:
+  og_image: /assets/posts/كيف-تنشئ-مقاطع-يوتيوب-قصيرة-youtube-shorts/thumbnail.webp
+  teaser: /assets/posts/كيف-تنشئ-مقاطع-يوتيوب-قصيرة-youtube-shorts/thumbnail-small.webp
 toc: true
 ---
 

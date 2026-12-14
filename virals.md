@@ -1,12 +1,7 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
-layout: home
+title: منوعات
+permalink: /virals/
+layout: collection
+collection: virals
+entries_layout: grid
 ---
-
-{% for viral in site.virals %}
-  <div class="cookie">
-    <h2><a href="{{ viral.url }}">{{ viral.title }}</a></h2>
-  </div>
-{% endfor %}

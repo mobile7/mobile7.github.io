@@ -1,66 +1,82 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you: 
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
+# Theme: Minimal Mistakes
+# https://mmistakes.github.io/minimal-mistakes/docs/configuration/
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "default" # light skin; the "dark" skin is loaded automatically in dark mode (see _includes/head/custom.html)
+
 # Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-
+locale: "ar"
+direction: "rtl"
 title: الموبايل السابع
+description: >-
+  مدونة متخصصة في ألعاب وبرامج ومراجعات الموبايل
+url: "https://mobile7.github.io"
+baseurl: ""
+logo: /assets/logo.svg
 email: abdulbasetbasher@yandex.com
-description: >- # this means to ignore newlines until "baseurl:"
-  مدونة متخصصة في العاب ويرامج ومراجعات الموبايل
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://mobile7.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-logo: /assets/logo.png
-author: abdokb
+date_format: "%Y-%m-%d"
+search: true
 
-# Build settings
-theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-seo-tag
-  - jekyll-tagging-related_posts
-  - jekyll-compose
+# SEO
+google_site_verification: -G5dixoARe9sGIrLkjmekdG-Lna37a0sPDmOrJLhpYk
+bing_site_verification: 90D24C694453A2A855B1805E06DDF076
+twitter:
+  username: poortechguy
 
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+# Analytics
+analytics:
+  provider: "google-gtag"
+  google:
+    tracking_id: "G-M50WDHXC1T"
+    anonymize_ip: false
 
+# Site author (shown in the sidebar of posts)
+author:
+  name: "Abdo KB"
+  avatar: /assets/logo.svg
+  bio: "مطور ومهتم بتقنيات الهواتف الذكية والتطبيقات والألعاب."
+  links:
+    - label: "Twitter"
+      icon: "fab fa-fw fa-square-x-twitter"
+      url: "https://twitter.com/poortechguy"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/abdulbasetbasher"
+
+# Footer
+footer:
+  links:
+    - label: "من نحن"
+      icon: "fas fa-fw fa-info-circle"
+      url: "/about/"
+    - label: "اتصل بنا"
+      icon: "fas fa-fw fa-envelope"
+      url: "/contact/"
+    - label: "سياسة الخصوصية"
+      icon: "fas fa-fw fa-user-shield"
+      url: "/privacy/"
+    - label: "اتفاقية الاستخدام"
+      icon: "fas fa-fw fa-file-alt"
+      url: "/terms/"
+
+# Reading
 permalink: /post/:title:output_ext
 paginate: 8
-paginate_path: "page:num"
+paginate_path: /page:num/
 
+# Build
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-feed
+
+exclude:
+  - thumbnail.xcf
+  - disavow.txt
+  - README.md
+  - Gemfile
+  - Gemfile.lock
 
 collections:
   virals:
@@ -70,22 +86,38 @@ collections:
     output: true
 
 defaults:
-  -
-    scope:
-      path: ""
-      type: category
-    values:
-      layout: "category"
-  -
-    scope:
+  # posts
+  - scope:
       path: ""
       type: posts
     values:
-      author: "Abdo KB"
-
-webmaster_verifications:
-  google: -G5dixoARe9sGIrLkjmekdG-Lna37a0sPDmOrJLhpYk
-  bing: 90D24C694453A2A855B1805E06DDF076
-  #alexa: 1234
-  #yandex: 1234
-  #baidu: 1234
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+      show_date: true
+      toc_sticky: true
+  # virals
+  - scope:
+      path: ""
+      type: virals
+    values:
+      layout: single
+      author_profile: true
+      share: true
+      show_date: true
+  # category pages
+  - scope:
+      path: ""
+      type: category
+    values:
+      layout: category
+      author_profile: false
+  # pages
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: false

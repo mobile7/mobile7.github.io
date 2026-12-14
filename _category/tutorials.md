@@ -1,5 +1,5 @@
 ---
-tag: شروحات
+title: "قسم شروحات"
+taxonomy: شروحات
 permalink: "/category/شروحات/"
-description: "قسم الشروحات في مدونة التقني الغلبان"
 ---

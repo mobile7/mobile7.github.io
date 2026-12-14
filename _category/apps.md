@@ -1,4 +1,5 @@
 ---
-tag: تطبيقات
+title: "قسم تطبيقات"
+taxonomy: تطبيقات
 permalink: "/category/تطبيقات/"
 ---
