@@ -17,7 +17,8 @@ layout: default
                         <p class="post-meta">
                             <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y"
                                 }}</time>
-                            {% if page.author %} • <span>{{ page.author }}</span>{% endif %}
+                            {% if page.last_modified_at %} • <span>آخر تحديث: <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y-%m-%d" }}</time></span>{% endif %}
+                            {% if page.author %} • <span>بقلم: <a href="/about/">{{ page.author }}</a></span>{% endif %}
                         </p>
                         {% if page.type != 'video' %}
                         <img width="1200" height="675" alt="{{ page.title }}" src="{{ page.image }}"

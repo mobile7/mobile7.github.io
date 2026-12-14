@@ -1,12 +1,22 @@
 ---
 layout: page
-title: Contact Us
+title: اتصل بنا
 permalink: /contact/
-lang_dir: ltr
-description: Contact us at Mobile7 and we will response as soon as possible.
+description: تواصل مع فريق مدونة الموبايل السابع لإرسال اقتراحاتك أو الإبلاغ عن خطأ في أحد المقالات أو الاستفسار عن أي موضوع.
 ---
 
-You can reach us through our social media accounts. Send us a message and we will respond as soon as possible.
+يسعدنا تواصلك معنا. نرحب بـ:
 
-* Twitter: [@poortechguy](https://twitter.com/poortechguy)
-* GitHub: [abdulbasetbasher](https://github.com/abdulbasetbasher)
+- **اقتراحات المواضيع** التي تريد أن نكتب عنها.
+- **الإبلاغ عن خطأ** أو معلومة قديمة في أحد المقالات. نراجع كل بلاغ ونصحح المقال إن لزم.
+- **الاستفسارات العامة** عن المدونة أو المحتوى.
+
+## طرق التواصل
+
+- **البريد الإلكتروني:** [{{ site.email }}](mailto:{{ site.email }})
+- **تويتر (X):** [@poortechguy](https://twitter.com/poortechguy)
+- **GitHub:** [abdulbasetbasher](https://github.com/abdulbasetbasher)
+
+نحاول الرد على جميع الرسائل خلال أيام قليلة.
+
+**ملاحظة:** لا نقدم دعما فنيا نيابة عن الشركات المذكورة في المقالات، ولن نطلب منك أبدا كلمات مرور أو رموز تحقق أو عبارات استرداد لمحافظ العملات الرقمية. أي رسالة تطلب ذلك باسمنا احتيال.

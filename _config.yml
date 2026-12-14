@@ -76,6 +76,12 @@ defaults:
       type: category
     values:
       layout: "category"
+  -
+    scope:
+      path: ""
+      type: posts
+    values:
+      author: "Abdo KB"
 
 webmaster_verifications:
   google: -G5dixoARe9sGIrLkjmekdG-Lna37a0sPDmOrJLhpYk
